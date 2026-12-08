@@ -1,6 +1,6 @@
 # Android Capture Secure Screen
 A tool that can take screenshots of secure activity using adb or Shizuku. 
-Support Android 11~15
+Only support Android 14~15
 
 通过Shizuku权限，对屏幕进行截图，包含secure flag screen。
 也可以直接通过adb shell截屏：
