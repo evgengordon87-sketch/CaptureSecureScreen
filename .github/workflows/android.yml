@@ -27,4 +27,4 @@ jobs:
     - name: upload artifact
       uses: actions/setup-java@v5
       with:
-        path: app/build/apk
+        path: app/build/outputs/apk
