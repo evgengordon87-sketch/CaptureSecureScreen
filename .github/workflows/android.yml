@@ -25,4 +25,4 @@ jobs:
     - name: Build with Gradle
       run: ./gradlew build
     - name: upload artifact
-      uses: no actions/upload-artifact@v4
+      uses: actions/upload-artifact@v4
